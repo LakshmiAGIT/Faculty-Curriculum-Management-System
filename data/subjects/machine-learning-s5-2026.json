@@ -1,0 +1,12 @@
+{
+  "name": "Machine Learning",
+  "code": "PCCST 503",
+  "scheme": "2024 Scheme",
+  "description": "Machine learning methods and techniques",
+  "modules": [
+    { "number": 1, "title": "Introduction to Supervised Learning & Regression", "materials": [] },
+    { "number": 2, "title": "Classification", "materials": [] },
+    { "number": 3, "title": "SVM", "materials": [] },
+    { "number": 4, "title": "Unsupervised Learning", "materials": [] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "site": { "title": "VJCET-CSE LECTURES", "welcome": "WELCOME !!!", "copyrightHolder": "VJCET" },
+  "college": { "name": "Viswajyothi College of Engineering and Technology", "short": "VJCET", "website": "https://vjcet.org/", "logo": "assets/college-logo.png" },
+  "faculty": {
+    "name": "Lakshmi Suresh",
+    "designation": "Assistant Professor",
+    "department": "Computer Science & Engineering",
+    "qualification": "M.Tech in CSE",
+    "experience": "4 Years & 5 Months",
+    "email": "lakshmi@vjcet.org",
+    "photo": "assets/faculty-photo.jpg",
+    "intro": "",
+    "expertise": [],
+    "researchInterests": [],
+    "achievements": [],
+    "publications": []
+  }
+}

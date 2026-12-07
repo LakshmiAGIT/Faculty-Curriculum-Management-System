@@ -1,0 +1,17 @@
+{
+  "currentYear": "2026-2027",
+  "years": [
+    {
+      "year": "2026-2027",
+      "branches": [
+        {
+          "code": "CSE",
+          "name": "Computer Science & Engineering",
+          "semesters": [
+            { "code": "S5", "subjects": ["data/subjects/machine-learning-s5-2026.json"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
